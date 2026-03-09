@@ -1,0 +1,3 @@
+laboratorio de GIT 
+estas líneas de texto
+otra linea de texto
